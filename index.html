@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelMind AI | Image Generator</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <span>PixelMind AI</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Gallery</a>
+            <a href="#">Pricing</a>
+            <a href="#">About</a>
+
+            <button id="themeBtn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <h1>Create Stunning AI Images</h1>
+
+        <p>
+            Turn your imagination into beautiful AI-generated artwork.
+            Enter a prompt, choose your style and generate amazing images.
+        </p>
+
+    </section>
+
+    <!-- ================= GENERATOR ================= -->
+
+    <section class="generator">
+
+        <textarea
+            id="prompt"
+            placeholder="Example: A futuristic city at sunset with flying cars..."
+        ></textarea>
+
+        <div class="controls">
+
+            <select id="style">
+                <option>Realistic</option>
+                <option>Anime</option>
+                <option>3D Render</option>
+                <option>Cartoon</option>
+                <option>Cyberpunk</option>
+                <option>Fantasy</option>
+            </select>
+
+            <select id="size">
+                <option>512 × 512</option>
+                <option selected>1024 × 1024</option>
+                <option>1792 × 1024</option>
+            </select>
+
+            <select id="count">
+                <option>1 Image</option>
+                <option>2 Images</option>
+                <option selected>4 Images</option>
+            </select>
+
+            <button id="generateBtn">
+                <i class="fa-solid fa-bolt"></i>
+                Generate Image
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= IMAGE GALLERY ================= -->
+
+    <section class="gallery">
+
+        <div class="image-card">
+            <div class="placeholder">
+                <i class="fa-solid fa-image"></i>
+                <p>Your AI Image</p>
+            </div>
+
+            <div class="actions">
+                <button><i class="fa-solid fa-download"></i></button>
+                <button><i class="fa-solid fa-heart"></i></button>
+            </div>
+        </div>
+
+        <div class="image-card">
+            <div class="placeholder">
+                <i class="fa-solid fa-image"></i>
+                <p>Your AI Image</p>
+            </div>
+
+            <div class="actions">
+                <button><i class="fa-solid fa-download"></i></button>
+                <button><i class="fa-solid fa-heart"></i></button>
+            </div>
+        </div>
+
+        <div class="image-card">
+            <div class="placeholder">
+                <i class="fa-solid fa-image"></i>
+                <p>Your AI Image</p>
+            </div>
+
+            <div class="actions">
+                <button><i class="fa-solid fa-download"></i></button>
+                <button><i class="fa-solid fa-heart"></i></button>
+            </div>
+        </div>
+
+        <div class="image-card">
+            <div class="placeholder">
+                <i class="fa-solid fa-image"></i>
+                <p>Your AI Image</p>
+            </div>
+
+            <div class="actions">
+                <button><i class="fa-solid fa-download"></i></button>
+                <button><i class="fa-solid fa-heart"></i></button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+        <p>© 2026 PixelMind AI | Frontend Web Development Project</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
